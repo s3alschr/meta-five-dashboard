@@ -853,7 +853,7 @@ const personalaufwandYearSegmentData = {
   "2023": {"B2B Firma Coaching Befragungen": 380131, "B2B Firma Coaching Diagnostik": 332824, "B2B Firma Coaching Organisationsentwicklung": 126788, "B2B Firma Coaching Team/Führungsberatungen": 134756, "B2B Firma Training Leadership/Zusammenarbeit": 198080},
   "2024": {"B2B Firma Coaching Befragungen": 405911, "B2B Firma Coaching Diagnostik": 355721, "B2B Firma Coaching Organisationsentwicklung": 135515, "B2B Firma Coaching Team/Führungsberatungen": 144021, "B2B Firma Training Leadership/Zusammenarbeit": 211708},
   "2025": {"B2B Firma Coaching Befragungen": 464383, "B2B Firma Coaching Diagnostik": 405014, "B2B Firma Coaching Organisationsentwicklung": 154291, "B2B Firma Coaching Team/Führungsberatungen": 167336, "B2B Firma Training Leadership/Zusammenarbeit": 241078},
-  "2026": {"B2B Firma Coaching Befragungen": 197420, "B2B Firma Coaching Diagnostik": 252885, "B2B Firma Coaching Organisationsentwicklung": 86828, "B2B Firma Coaching Team/Führungsberatungen": 93622, "B2B Firma Training Leadership/Zusammenarbeit": 113394}
+  "2026": {"B2B Firma Coaching Befragungen": 188404, "B2B Firma Coaching Diagnostik": 203041, "B2B Firma Coaching Organisationsentwicklung": 83487, "B2B Firma Coaching Team/Führungsberatungen": 88086, "B2B Firma Training Leadership/Zusammenarbeit": 124872}
 };
 
 const personalaufwandMonthSegmentData = {
@@ -897,7 +897,7 @@ const personalaufwandMonthSegmentData = {
   "2026-02": {"B2B Firma Coaching Befragungen": 34780, "B2B Firma Coaching Diagnostik": 39170, "B2B Firma Coaching Organisationsentwicklung": 16149, "B2B Firma Coaching Team/Führungsberatungen": 17035, "B2B Firma Training Leadership/Zusammenarbeit": 24118},
   "2026-03": {"B2B Firma Coaching Befragungen": 34840, "B2B Firma Coaching Diagnostik": 41257, "B2B Firma Coaching Organisationsentwicklung": 16945, "B2B Firma Coaching Team/Führungsberatungen": 17880, "B2B Firma Training Leadership/Zusammenarbeit": 25361},
   "2026-04": {"B2B Firma Coaching Befragungen": 34840, "B2B Firma Coaching Diagnostik": 41257, "B2B Firma Coaching Organisationsentwicklung": 16945, "B2B Firma Coaching Team/Führungsberatungen": 17880, "B2B Firma Training Leadership/Zusammenarbeit": 25361},
-  "2026-05": {"B2B Firma Coaching Befragungen": 58180, "B2B Firma Coaching Diagnostik": 92031, "B2B Firma Coaching Organisationsentwicklung": 20640, "B2B Firma Coaching Team/Führungsberatungen": 23792, "B2B Firma Training Leadership/Zusammenarbeit": 14436}
+  "2026-05": {"B2B Firma Coaching Befragungen": 49164, "B2B Firma Coaching Diagnostik": 42187, "B2B Firma Coaching Organisationsentwicklung": 17299, "B2B Firma Coaching Team/Führungsberatungen": 18256, "B2B Firma Training Leadership/Zusammenarbeit": 25914}
 };
 
 // ===================== HELPERS =====================
@@ -2715,15 +2715,15 @@ function renderHeadcountTable() {
 // ===================== GEHALTSTABELLE (PERSONIO) =====================
 // Quelle: Personio Report Builder – Anteiliges Bruttoentgelt (Fixgehalt) in EUR
 // Filter: Status=Aktiv, Gesellschaft=meta five GmbH | Abgerufen: 01.06.2026
-const salaryMonths = ['Dez 2025','Jan 2026','Feb 2026','März 2026','Apr 2026'];
+const salaryMonths = ['Dez 2025','Jan 2026','Feb 2026','März 2026','Apr 2026','Mai 2026'];
 const salaryDepts = [
-  { name:'Consulting',         fullName:'M5 - Consulting',                     color:'#4e79c4', data:[69681.00, 70182.29, 72106.71, 74141.00, 72518.33] },
-  { name:'Feedback Solutions', fullName:'M5 - Feedback Solutions',             color:'#2ea68a', data:[28699.68, 26290.00, 26290.00, 29002.90, 32540.00] },
-  { name:'IT',                 fullName:'M5 - IT',                             color:'#76c7ef', data:[20135.00, 20135.00, 20135.00, 20135.00, 20135.00] },
-  { name:'Management',         fullName:'M5 - Management',                     color:'#6d4eb4', data:[10000.00, 10000.00, 10000.00, 10000.00, 10000.00] },
-  { name:'Business Ops',       fullName:'M5 - Business Operations Management', color:'#f5c842', data:[7637.50,  7637.50,  7637.50,  7637.50,  7637.50 ] },
-  { name:'Marketing & Sales',  fullName:'M5 - Marketing & Sales',              color:'#e5821e', data:[0,        0,        6250.00,  6250.00,  6250.00 ] },
-  { name:'Grafik',             fullName:'M5 - Grafik',                         color:'#e05cd3', data:[0,        0,        0,        0,        0       ] },
+  { name:'Consulting',         fullName:'M5 - Consulting',                     color:'#4e79c4', data:[69681.00, 70182.29, 72106.71, 74141.00, 72518.33, 72518.33] },
+  { name:'Feedback Solutions', fullName:'M5 - Feedback Solutions',             color:'#2ea68a', data:[28699.68, 26290.00, 26290.00, 29002.90, 32540.00, 32540.00] },
+  { name:'IT',                 fullName:'M5 - IT',                             color:'#76c7ef', data:[20135.00, 20135.00, 20135.00, 20135.00, 20135.00, 20135.00] },
+  { name:'Management',         fullName:'M5 - Management',                     color:'#6d4eb4', data:[10000.00, 10000.00, 10000.00, 10000.00, 10000.00, 10000.00] },
+  { name:'Business Ops',       fullName:'M5 - Business Operations Management', color:'#f5c842', data:[7637.50,  7637.50,  7637.50,  7637.50,  7637.50,  7637.50 ] },
+  { name:'Marketing & Sales',  fullName:'M5 - Marketing & Sales',              color:'#e5821e', data:[0,        0,        6250.00,  6250.00,  6250.00,  6250.00 ] },
+  { name:'Grafik',             fullName:'M5 - Grafik',                         color:'#e05cd3', data:[0,        0,        0,        0,        0,        0       ] },
 ];
 const salaryTotals = salaryMonths.map((_,mi) => salaryDepts.reduce((s,d)=>s+d.data[mi],0));
 
@@ -2734,8 +2734,8 @@ function renderSalaryTable() {
 
   salaryDepts.forEach(d => {
     const jan = d.data[1], apr = d.data[4];
-    const ytd = d.data.slice(1, 5).reduce((a, b) => a + b, 0); // Jan–Apr sum
-    const trend = apr - jan;
+    const ytd = d.data.slice(1, 6).reduce((a, b) => a + b, 0); // Jan–Mai sum
+    const trend = d.data[5] - jan;
     const trendStr = trend > 0  ? `<span style="color:#2d7a4f;font-weight:700;">▲ +${fmtEUR(trend)} €</span>`
                    : trend < 0  ? `<span style="color:#c0392b;font-weight:700;">▼ ${fmtEUR(trend)} €</span>`
                    : `<span style="color:#aaa;">— 0 €</span>`;
@@ -2756,8 +2756,8 @@ function renderSalaryTable() {
 
   // Total row
   const totalCells = salaryTotals.map(t => `<td style="text-align:right;font-weight:700;">${fmtEUR(t)} €</td>`).join('');
-  const totalYTD = salaryTotals.slice(1, 5).reduce((a, b) => a + b, 0);
-  const totalTrend = salaryTotals[4] - salaryTotals[1];
+  const totalYTD = salaryTotals.slice(1, 6).reduce((a, b) => a + b, 0);
+  const totalTrend = salaryTotals[5] - salaryTotals[1];
   const ttStr = totalTrend >= 0
     ? `<span style="color:#2d7a4f;font-weight:700;">▲ +${fmtEUR(totalTrend)} €</span>`
     : `<span style="color:#c0392b;font-weight:700;">▼ ${fmtEUR(totalTrend)} €</span>`;
